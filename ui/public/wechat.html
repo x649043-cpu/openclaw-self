@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>零壹跃迁 - 免费AI算力</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: 
+        radial-gradient(ellipse at 20% 20%, rgba(34, 197, 94, 0.15) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 80%, rgba(16, 185, 129, 0.1) 0%, transparent 50%),
+        linear-gradient(135deg, #0e1015 0%, #13151f 50%, #0e1015 100%);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 20px;
+    }
+    .container {
+      background: rgba(22, 25, 32, 0.8);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(34, 197, 94, 0.2);
+      border-radius: 24px;
+      padding: 40px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 
+        0 0 60px rgba(34, 197, 94, 0.1),
+        0 25px 50px rgba(0, 0, 0, 0.4);
+    }
+    .title {
+      color: #ffffff;
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+    .qr-container {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 16px;
+      display: inline-block;
+      margin-bottom: 24px;
+    }
+    .qr-container img {
+      width: 280px;
+      height: 280px;
+      display: block;
+    }
+    .tips {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .tips strong {
+      color: #4ade80;
+    }
+    .back-link {
+      display: inline-block;
+      margin-top: 24px;
+      color: rgba(255, 255, 255, 0.5);
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+    .back-link:hover {
+      color: #4ade80;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">免费AI算力</h1>
+    <p class="subtitle">扫码加入微信群，获取更多AI算力资源</p>
+    
+    <div class="qr-container">
+      <img src="/wechat-qr.jpg" alt="微信群二维码">
+    </div>
+    
+    <p class="tips">
+      <strong>使用方法：</strong><br>
+      1. 长按二维码图片保存到相册<br>
+      2. 打开微信扫一扫<br>
+      3. 从相册选择二维码图片<br>
+      4. 点击加入群聊
+    </p>
+    
+    <a href="/" class="back-link">← 返回首页</a>
+  </div>
+</body>
+</html>
